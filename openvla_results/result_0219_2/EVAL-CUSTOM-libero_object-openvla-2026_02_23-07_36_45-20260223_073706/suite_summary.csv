@@ -1,0 +1,11 @@
+suite_name,task_id,task_name,num_episodes,success_rate,avg_total_fwdbias,avg_completion,avg_space_eff,avg_time_eff,avg_smoothness,avg_safety,avg_raw_dev,avg_dropped
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

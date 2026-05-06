@@ -1,0 +1,199 @@
+Logging to: /inspire/hdd/project/wuliqifa/czxs25210147/openvla-oft/openvla_logs/log_0219_2/EVAL-CUSTOM-libero_object-openvla-2026_02_23-07_36_45.txt
+Results dir: /inspire/hdd/project/wuliqifa/czxs25210147/openvla-oft/openvla_results/result_0219_2/EVAL-CUSTOM-libero_object-openvla-2026_02_23-07_36_45-20260223_073706
+Task suite: libero_object (num_tasks=10)
+
+Task 0: pick up the alphabet soup and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=1--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=2--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=3--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=4--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=5--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+
+Task 1: pick up the cream cheese and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=6--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=7--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=8--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=9--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=10--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+
+Task 2: pick up the salad dressing and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=11--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=12--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=13--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=14--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=15--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+
+Task 3: pick up the bbq sauce and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=16--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=17--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=18--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=19--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=20--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+
+Task 4: pick up the ketchup and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=21--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=22--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=23--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=24--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=25--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+
+Task 5: pick up the tomato sauce and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=26--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=27--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=28--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=29--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=30--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+
+Task 6: pick up the butter and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=31--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=32--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=33--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=34--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=35--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+
+Task 7: pick up the milk and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=36--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=37--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=38--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=39--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=40--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+
+Task 8: pick up the chocolate pudding and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=41--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=42--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=43--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=44--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=45--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+
+Task 9: pick up the orange juice and place it in the basket
+Init-state source: official task_suite init_states
+Running episodes: 0..4
+Starting episode 0...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=46--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=47--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=48--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=49--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_02_23/2026_02_23-07_36_45--openvla_oft--episode=50--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+Final results:
+Total episodes: 50
+Total successes: 50
+Overall success rate: 1.0000 (100.0%)
+Suite avg total_fwdbias: 0.00
+CSV saved: /inspire/hdd/project/wuliqifa/czxs25210147/openvla-oft/openvla_results/result_0219_2/EVAL-CUSTOM-libero_object-openvla-2026_02_23-07_36_45-20260223_073706/global_summary.csv and /inspire/hdd/project/wuliqifa/czxs25210147/openvla-oft/openvla_results/result_0219_2/EVAL-CUSTOM-libero_object-openvla-2026_02_23-07_36_45-20260223_073706/suite_summary.csv

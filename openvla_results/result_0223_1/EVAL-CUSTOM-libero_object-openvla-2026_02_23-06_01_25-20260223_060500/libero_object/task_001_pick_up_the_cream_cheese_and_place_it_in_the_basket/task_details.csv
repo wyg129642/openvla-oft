@@ -1,0 +1,2 @@
+task_id,task_name,task_description,demo_idx,success,total_fwdbias,total_hybrid,completion,space_eff,time_eff,smoothness,safety,raw_dev,raw_space_val,raw_time_val,raw_fft_val,dropped
+1,pick_up_the_cream_cheese_and_place_it_in_the_basket,pick up the cream cheese and place it in the basket,0,0,30.25,30.25,37.34,24.36,4.56,62.25,0.03,0.087,0.267,0.028,0.088,True

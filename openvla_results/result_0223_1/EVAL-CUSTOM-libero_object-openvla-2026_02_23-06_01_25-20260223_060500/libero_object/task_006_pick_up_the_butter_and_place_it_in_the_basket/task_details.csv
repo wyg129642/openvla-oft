@@ -1,0 +1,2 @@
+task_id,task_name,task_description,demo_idx,success,total_fwdbias,total_hybrid,completion,space_eff,time_eff,smoothness,safety,raw_dev,raw_space_val,raw_time_val,raw_fft_val,dropped
+6,pick_up_the_butter_and_place_it_in_the_basket,pick up the butter and place it in the basket,0,0,26.0,26.0,34.92,40.36,5.21,24.7,0.0,0.05,0.452,0.034,0.151,True

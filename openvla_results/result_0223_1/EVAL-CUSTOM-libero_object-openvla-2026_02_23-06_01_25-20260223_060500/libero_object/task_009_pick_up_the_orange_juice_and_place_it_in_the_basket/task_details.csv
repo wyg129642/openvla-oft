@@ -1,0 +1,2 @@
+task_id,task_name,task_description,demo_idx,success,total_fwdbias,total_hybrid,completion,space_eff,time_eff,smoothness,safety,raw_dev,raw_space_val,raw_time_val,raw_fft_val,dropped
+9,pick_up_the_orange_juice_and_place_it_in_the_basket,pick up the orange juice and place it in the basket,0,0,39.13,39.13,36.26,22.86,4.19,26.5,99.92,0.145,0.246,0.025,0.147,True

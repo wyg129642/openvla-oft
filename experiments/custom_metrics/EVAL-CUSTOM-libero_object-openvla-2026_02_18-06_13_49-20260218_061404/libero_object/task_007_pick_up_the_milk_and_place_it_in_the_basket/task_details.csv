@@ -1,0 +1,2 @@
+task_id,task_name,task_description,demo_idx,success,total_fwdbias,total_hybrid,completion,space_eff,time_eff,smoothness,safety,raw_dev,raw_space_val,raw_time_val,raw_fft_val,dropped
+7,pick_up_the_milk_and_place_it_in_the_basket,pick up the milk and place it in the basket,0,0,22.44,22.44,33.42,30.05,4.64,16.2,0.0,0.083,0.339,0.029,0.172,True

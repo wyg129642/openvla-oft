@@ -1,0 +1,11 @@
+suite_name,task_id,task_name,num_episodes,success_rate,avg_total_fwdbias,avg_completion,avg_space_eff,avg_time_eff,avg_smoothness,avg_safety,avg_raw_dev,avg_dropped
+libero_object,0,pick_up_the_alphabet_soup_and_place_it_in_the_basket,1,1.0,86.62,95.37,88.05,66.39,85.38,73.63,0.018,0.0
+libero_object,1,pick_up_the_cream_cheese_and_place_it_in_the_basket,1,0.0,27.35,37.34,22.21,4.56,45.03,0.0,0.116,1.0
+libero_object,2,pick_up_the_salad_dressing_and_place_it_in_the_basket,1,0.0,23.97,3.17,10.77,2.42,48.3,89.59,0.115,1.0
+libero_object,3,pick_up_the_bbq_sauce_and_place_it_in_the_basket,1,0.0,77.18,100.0,84.42,12.44,21.82,100.0,0.036,1.0
+libero_object,4,pick_up_the_ketchup_and_place_it_in_the_basket,1,1.0,16.62,10.24,16.32,3.31,61.53,0.0,0.062,1.0
+libero_object,5,pick_up_the_tomato_sauce_and_place_it_in_the_basket,1,0.0,20.69,33.99,20.19,3.92,13.0,0.12,0.171,1.0
+libero_object,6,pick_up_the_butter_and_place_it_in_the_basket,1,0.0,45.49,34.92,33.09,5.21,61.95,100.0,0.083,1.0
+libero_object,7,pick_up_the_milk_and_place_it_in_the_basket,1,0.0,22.44,33.42,30.05,4.64,16.2,0.0,0.083,1.0
+libero_object,8,pick_up_the_chocolate_pudding_and_place_it_in_the_basket,1,1.0,70.7,93.3,86.08,57.62,66.96,0.0,0.037,0.0
+libero_object,9,pick_up_the_orange_juice_and_place_it_in_the_basket,1,0.0,24.66,11.0,12.65,2.76,16.91,100.0,0.157,0.0

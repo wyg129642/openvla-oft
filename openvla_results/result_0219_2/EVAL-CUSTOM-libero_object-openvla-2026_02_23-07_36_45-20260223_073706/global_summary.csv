@@ -1,0 +1,2 @@
+suite_name,num_tasks,num_episodes,success_rate,avg_total_fwdbias,avg_completion,avg_space_eff,avg_time_eff,avg_smoothness,avg_safety,avg_raw_dev,avg_dropped_rate
+libero_object,10,50,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
